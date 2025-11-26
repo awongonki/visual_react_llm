@@ -9,11 +9,11 @@
 
 ## 🎯 Project Context
 **Presentation:** *Advancing Evaluation Methods in the Age of AI*  
-**Audience:** Green Climate Fund (GCF) Board & Stakeholders  
+**Audience:** Green Climate Fund (GCF) IEU unit
 
 This project was engineered to visually articulate a critical distinction in algorithmic auditing: **The "Black Box" problem.** 
 
-While Large Language Models (LLMs) offer power, their probabilistic nature creates "foggy," non-deterministic outcomes. For high-accountability use cases—such as GCF funding evaluations—classic **Supervised Machine Learning (Linear Regression / Decision Trees)** offers superior interpretability and audit trails.
+While Large Language Models offer power, their probabilistic nature creates "foggy," non-deterministic outcomes. For high-accountability use cases—such as GCF funding evaluations—classic **Supervised Machine Learning (Linear Regression / Decision Trees)** offers superior interpretability and audit trails.
 
 ## 🕹️ The Experience
 
@@ -39,7 +39,7 @@ This web-based simulation demonstrates two states of algorithmic transparency:
 *   **Deployment:** WebGL (Runs in browser).
 
 ## 🚀 Usage
-1.  **Launch the Demo:** [[Insert Link to your Live Demo Here](https://2dp6z2-3000.csb.app/)]
+1.  **Launch the Demo:** [(https://2dp6z2-3000.csb.app/)]
 2.  **Toggle the Simulation:** Click the button at the bottom center to switch between "Black Box" and "Transparent" modes.
 
 ---
